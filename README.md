@@ -29,9 +29,9 @@ Date:
 |---|-------------------|----------------------------|-----------------------|------------------------------------------------|------------------------|
 | 1 |   Dec 22, 2026    |   Linux Kernel             | Vulnerability         |integer truncation error in net filter component|  www.cert-in.org.in    |
 | 2 |   Nov 04, 2026    | BFSI (Finance)             | AI-Driver API fraud   | Exposed test servers, weak API's               |  www.cert-in.org.in    |
-| 3 |   Dec 14–17, 2026 |Bank of Maharashtra(banking)|Cyber fraud ₹92.5 crore| Approval and OTP manipulation (alleged)        |  www.medianama.com     |
-| 4 |   Nov, 2026       |  Razorpay (fintech)        |  Unauthorised payouts | Test environment gaps                          |  https://scambaba.com  |
-| 5 |   Dec 7, 2026     |  Wockhardt (pharma)        | Ransomware            |Not disclosed                                   |www.openthemagazine.com |
+| 3 |   Dec 14–17, 2026 |Bank of Maharashtra(banking)|Cyber fraud ₹92.5 crore| Approval and OTP manipulation (alleged)        |https://www.medianama.com/2026/12/223-indias-weather-department-cyberattacks/    |
+| 4 |   Nov, 2026       |  Razorpay (fintech)        |  Unauthorised payouts | Test environment gaps                          |https://scambaba.com/breaches/2026/december/|
+| 5 |   Dec 7, 2026     |  Wockhardt (pharma)        | Ransomware            |Not disclosed                                   |https://openthemagazine.com/india/2026-in-review-bank-of-maharashtras-92-crore-cyber-heist-did-hackers-have-a-field-day-in-2026|
 
 What most of these attacks had in common:
 
